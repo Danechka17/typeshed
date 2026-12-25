@@ -1,11 +1,11 @@
-from _typeshed import FloatInt, Incomplete
+from _typeshed import Incomplete
 
 class diff_match_patch:
-    Diff_Timeout: FloatInt
+    Diff_Timeout: float | int
     Diff_EditCost: int
-    Match_Threshold: FloatInt
+    Match_Threshold: float | int
     Match_Distance: int
-    Patch_DeleteThreshold: FloatInt
+    Patch_DeleteThreshold: float | int
     Patch_Margin: int
     Match_MaxBits: int
     def __init__(self) -> None: ...

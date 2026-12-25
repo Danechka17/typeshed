@@ -1,16 +1,16 @@
-from _typeshed import FloatInt, Incomplete
+from _typeshed import Incomplete
 from collections.abc import Generator
 from typing import Literal
 
 class Differ:
-    F: FloatInt
+    F: float | int
     uniqueattrs: Incomplete
     fast_match: Incomplete
     best_match: Incomplete
     ignored_attrs: Incomplete
     def __init__(
         self,
-        F: FloatInt | None = None,
+        F: float | int | None = None,
         uniqueattrs=None,
         ratio_mode: Literal["accurate", "fast", "faster"] = "fast",
         fast_match: bool = False,
